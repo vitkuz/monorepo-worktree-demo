@@ -1,13 +1,4 @@
-:root { color-scheme: light; }
-body {
-  margin: 0;
-  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-  background: #f5f7fb;
-  color: #1f2937;
-}
-.container {
-  min-height: 100vh;
-  display: grid;
-  place-items: center;
-  text-align: center;
-}
+body { margin:0; background:#0a0f0a; color:#6bff6b; font-family:"Courier New",monospace; }
+.term { min-height:100vh; display:grid; place-content:center; gap:.8rem; width:min(760px,92vw); margin:auto; text-shadow:0 0 8px rgba(107,255,107,.45); }
+h1 { margin:0; letter-spacing:.12em; }
+a { color:#0a0f0a; background:#6bff6b; text-decoration:none; padding:.4rem .8rem; width:fit-content; }
